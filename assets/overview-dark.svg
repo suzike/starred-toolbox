@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="581" viewBox="0 0 850 581" role="img" aria-label="收藏概览：指标、分类分布与语言分布">
 <rect x="0.5" y="0.5" width="849" height="580" rx="14" fill="#0D1117" stroke="#30363D"/>
-<text x="32.0" y="55.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="23" fill="#E6EDF3" font-weight="600">181</text>
+<text x="32.0" y="55.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="23" fill="#E6EDF3" font-weight="600">182</text>
 <text x="32.0" y="75.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#7D8590">收录仓库</text>
 <text x="228.5" y="55.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="23" fill="#E6EDF3" font-weight="600">11</text>
 <text x="228.5" y="75.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#7D8590">分类</text>
@@ -13,36 +13,36 @@
 <text x="46.0" y="140.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#E6EDF3" font-weight="600">分类分布</text>
 <text x="272.0" y="162.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">Agent 扩展、Skills 与工具协议</text>
 <rect x="286.0" y="155.0" width="486.0" height="6" rx="3.0" fill="#818CF8" fill-opacity="1.000"/>
-<text x="818.0" y="162.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">43</text>
+<text x="818.0" y="162.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">44</text>
 <text x="272.0" y="186.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">AI Agent 与编码智能体</text>
-<rect x="286.0" y="179.0" width="373.0" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.895"/>
+<rect x="286.0" y="179.0" width="364.5" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.887"/>
 <text x="818.0" y="186.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">33</text>
 <text x="272.0" y="210.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">编程学习与计算机基础</text>
-<rect x="286.0" y="203.0" width="248.7" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.780"/>
+<rect x="286.0" y="203.0" width="243.0" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.775"/>
 <text x="818.0" y="210.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">22</text>
 <text x="272.0" y="234.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">信息聚合与效率工具</text>
-<rect x="286.0" y="227.0" width="226.0" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.759"/>
+<rect x="286.0" y="227.0" width="220.9" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.755"/>
 <text x="818.0" y="234.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">20</text>
 <text x="272.0" y="258.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">内容创作与多媒体生成</text>
-<rect x="286.0" y="251.0" width="180.8" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.717"/>
+<rect x="286.0" y="251.0" width="176.7" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.714"/>
 <text x="818.0" y="258.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">16</text>
 <text x="272.0" y="282.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">知识库、RAG 与记忆</text>
-<rect x="286.0" y="275.0" width="158.2" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.697"/>
+<rect x="286.0" y="275.0" width="154.6" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.693"/>
 <text x="818.0" y="282.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">14</text>
 <text x="272.0" y="306.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">汽车电子、车载测试与控制</text>
-<rect x="286.0" y="299.0" width="101.7" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.644"/>
+<rect x="286.0" y="299.0" width="99.4" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.642"/>
 <text x="818.0" y="306.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">9</text>
 <text x="272.0" y="330.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">MATLAB / Simulink 与基于模型的设计</text>
-<rect x="286.0" y="323.0" width="90.4" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.634"/>
+<rect x="286.0" y="323.0" width="88.4" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.632"/>
 <text x="818.0" y="330.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">8</text>
 <text x="272.0" y="354.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">其他</text>
-<rect x="286.0" y="347.0" width="90.4" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.634"/>
+<rect x="286.0" y="347.0" width="88.4" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.632"/>
 <text x="818.0" y="354.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">8</text>
 <text x="272.0" y="378.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">机器学习与深度学习框架</text>
-<rect x="286.0" y="371.0" width="67.8" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.613"/>
+<rect x="286.0" y="371.0" width="66.3" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.611"/>
 <text x="818.0" y="378.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">6</text>
 <text x="272.0" y="402.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#A9B2BD" text-anchor="end">工程方法论与研发流程</text>
-<rect x="286.0" y="395.0" width="22.6" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.571"/>
+<rect x="286.0" y="395.0" width="22.1" height="6" rx="3.0" fill="#818CF8" fill-opacity="0.570"/>
 <text x="818.0" y="402.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#E6EDF3" font-weight="600" text-anchor="end">2</text>
 <rect x="32" y="426.0" width="3" height="14" rx="1.5" fill="#818CF8"/>
 <text x="46.0" y="438.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#E6EDF3" font-weight="600">语言分布</text>
@@ -90,36 +90,36 @@
 <circle cx="406.1" cy="502.0" r="3.5" fill="#F34B7D" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
 <text x="416.6" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">C++</text>
 <text x="453.2" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">2</text>
-<rect x="472.2" y="489.0" width="59.2" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
-<circle cx="486.7" cy="502.0" r="3.5" fill="#555555" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
-<text x="497.2" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">C</text>
-<text x="520.4" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
-<rect x="539.4" y="489.0" width="65.9" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
-<circle cx="553.9" cy="502.0" r="3.5" fill="#7355DD" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
-<text x="564.4" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">C#</text>
-<text x="594.3" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
-<rect x="613.3" y="489.0" width="79.3" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
-<circle cx="627.8" cy="502.0" r="3.5" fill="#00B4AB" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
-<text x="638.3" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">Dart</text>
-<text x="681.6" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
-<rect x="700.6" y="489.0" width="79.3" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
-<circle cx="715.1" cy="502.0" r="3.5" fill="#B07219" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
-<text x="725.6" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">Java</text>
-<text x="768.9" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
-<rect x="32.0" y="523.0" width="106.2" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
-<circle cx="46.5" cy="536.0" r="3.5" fill="#7D8590" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
-<text x="57.0" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">Markdown</text>
-<text x="127.2" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
-<rect x="146.2" y="523.0" width="86.0" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
-<circle cx="160.7" cy="536.0" r="3.5" fill="#89E051" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
-<text x="171.2" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">Shell</text>
-<text x="221.2" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
-<rect x="240.2" y="523.0" width="72.6" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
-<circle cx="254.7" cy="536.0" r="3.5" fill="#3D6117" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
-<text x="265.2" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">TeX</text>
-<text x="301.8" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
-<rect x="320.8" y="523.0" width="88.4" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
-<circle cx="335.3" cy="536.0" r="3.5" fill="#7D8590" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
-<text x="345.8" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">未标注</text>
-<text x="398.3" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">8</text>
+<rect x="472.2" y="489.0" width="86.0" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
+<circle cx="486.7" cy="502.0" r="3.5" fill="#89E051" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
+<text x="497.2" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">Shell</text>
+<text x="547.3" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">2</text>
+<rect x="566.3" y="489.0" width="59.2" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
+<circle cx="580.8" cy="502.0" r="3.5" fill="#555555" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
+<text x="591.3" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">C</text>
+<text x="614.4" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
+<rect x="633.4" y="489.0" width="65.9" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
+<circle cx="647.9" cy="502.0" r="3.5" fill="#7355DD" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
+<text x="658.4" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">C#</text>
+<text x="688.3" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
+<rect x="707.3" y="489.0" width="79.3" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
+<circle cx="721.8" cy="502.0" r="3.5" fill="#00B4AB" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
+<text x="732.3" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">Dart</text>
+<text x="775.6" y="506.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
+<rect x="32.0" y="523.0" width="79.3" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
+<circle cx="46.5" cy="536.0" r="3.5" fill="#B07219" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
+<text x="57.0" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">Java</text>
+<text x="100.3" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
+<rect x="119.3" y="523.0" width="106.2" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
+<circle cx="133.8" cy="536.0" r="3.5" fill="#7D8590" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
+<text x="144.3" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">Markdown</text>
+<text x="214.5" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
+<rect x="233.5" y="523.0" width="72.6" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
+<circle cx="248.0" cy="536.0" r="3.5" fill="#3D6117" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
+<text x="258.5" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">TeX</text>
+<text x="295.1" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">1</text>
+<rect x="314.1" y="523.0" width="88.4" height="26" rx="13.0" fill="#161B22" stroke="#30363D"/>
+<circle cx="328.6" cy="536.0" r="3.5" fill="#7D8590" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
+<text x="339.1" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#A9B2BD">未标注</text>
+<text x="391.6" y="540.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#E6EDF3" font-weight="600" text-anchor="end">8</text>
 </svg>
