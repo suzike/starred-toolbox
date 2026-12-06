@@ -13,7 +13,7 @@
 ## 目录
 
 <table width="100%">
-<tr><td width="320"><a href="#ai-agent-与编码智能体">AI Agent 与编码智能体</a></td><td width="60" align="right">33</td><td width="320"><a href="#agent-扩展skills-与工具协议">Agent 扩展、Skills 与工具协议</a></td><td width="60" align="right">44</td></tr>
+<tr><td width="320"><a href="#ai-agent-与编码智能体">AI Agent 与编码智能体</a></td><td width="60" align="right">34</td><td width="320"><a href="#agent-扩展skills-与工具协议">Agent 扩展、Skills 与工具协议</a></td><td width="60" align="right">45</td></tr>
 <tr><td width="320"><a href="#知识库rag-与记忆">知识库、RAG 与记忆</a></td><td width="60" align="right">14</td><td width="320"><a href="#matlab-simulink-与基于模型的设计">MATLAB / Simulink 与基于模型的设计</a></td><td width="60" align="right">9</td></tr>
 <tr><td width="320"><a href="#汽车电子车载测试与控制">汽车电子、车载测试与控制</a></td><td width="60" align="right">9</td><td width="320"><a href="#内容创作与多媒体生成">内容创作与多媒体生成</a></td><td width="60" align="right">17</td></tr>
 <tr><td width="320"><a href="#信息聚合与效率工具">信息聚合与效率工具</a></td><td width="60" align="right">20</td><td width="320"><a href="#编程学习与计算机基础">编程学习与计算机基础</a></td><td width="60" align="right">25</td></tr>
@@ -27,26 +27,26 @@
 
 | 仓库 | 分类 | 语言 | 星标于 |
 | :--- | :--- | :--- | ---: |
+| [konnga/skill-buddy](https://github.com/konnga/skill-buddy) | Agent 扩展、Skills 与工具协议 | TypeScript | 2026-12-06 |
+| [trycua/cua](https://github.com/trycua/cua) | AI Agent 与编码智能体 | Rust | 2026-12-06 |
 | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 其他 | Rust | 2026-12-05 |
 | [oil-oil/vibe-hub](https://github.com/oil-oil/vibe-hub) | 编程学习与计算机基础 | TypeScript | 2026-12-05 |
 | [joeseesun/joka](https://github.com/joeseesun/joka) | 内容创作与多媒体生成 | TypeScript | 2026-12-04 |
-| [SometingGBBB/Simcenter-Amesim-MCP](https://github.com/SometingGBBB/Simcenter-Amesim-MCP) | MATLAB / Simulink 与基于模型的设计 | Python | 2026-12-03 |
-| [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | 编程学习与计算机基础 | Python | 2026-11-30 |
 
 ## AI Agent 与编码智能体
 
-<sub>33 个 · [返回目录](#目录)</sub>
+<sub>34 个 · [返回目录](#目录)</sub>
 
-- **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** <sub>TypeScript · ★ 291.2k</sub>
+- **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** <sub>TypeScript · ★ 291.4k</sub>
   插件化的 DeepSeek 智能体运行时，一切能力皆以插件形式接入。
   <sub>想基于 DeepSeek 模型搭建可扩展的编码智能体时。</sub>
 - **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** <sub>Python · ★ 188.3k</sub>
   可自主拆解并执行任务的开源 AI 智能体框架。
   <sub>想研究自主 Agent 的早期实现思路时。</sub>
-- **[stablyai/orca](https://github.com/stablyai/orca)** <sub>TypeScript · ★ 158.1k</sub>
+- **[stablyai/orca](https://github.com/stablyai/orca)** <sub>TypeScript · ★ 159.2k</sub>
   多编码智能体编排平台，可在桌面、移动与远程运行多个 Agent。
   <sub>需要同时调度 Claude Code 等多个编码 Agent 并统一管理时。</sub>
-- **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** <sub>TypeScript · ★ 94.9k</sub>
+- **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** <sub>TypeScript · ★ 95k</sub>
   可自主完成编码、调试与多步开发任务的 AI 智能体平台。
   <sub>需要让 AI 独立接手开发任务、减少人工逐步操作时。</sub>
 - **[666ghj/MiroFish](https://github.com/666ghj/MiroFish)** <sub>Python · ★ 87.7k</sub>
@@ -64,10 +64,13 @@
 - **[can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)** <sub>TypeScript · ★ 40.6k</sub>
   集成 IDE 能力的终端编码智能体，支持多模型提供商与 MCP。
   <sub>需要在终端里用自有订阅驱动编码 Agent 并接入编辑器时。</sub>
-- **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** <sub>Dart · ★ 38.9k</sub>
+- **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** <sub>Dart · ★ 39.3k</sub>
   将 DeepSeek Harness 编码智能体移植到手机端运行的 Flutter 应用。
   <sub>需要在手机上运行编码 Agent 或远程操控电脑上的 Agent 时。</sub>
-- **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** <sub>TypeScript · ★ 30.8k</sub>
+- **[trycua/cua](https://github.com/trycua/cua)** <sub>Rust · ★ 34.5k</sub>
+  提供跨系统沙箱、驱动与基准，用于训练和评测计算机使用智能体的开源框架。
+  <sub>需要构建或评测能操作桌面环境的 computer-use 智能体时。</sub>
+- **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** <sub>TypeScript · ★ 30.9k</sub>
   开源自托管的 AI 智能体平台，为机器人提供可操作的虚拟机环境。
   <sub>需要自建可让智能体在虚拟机中执行计算机操作任务的环境时。</sub>
 - **[getpaseo/paseo](https://github.com/getpaseo/paseo)** <sub>TypeScript · ★ 27.2k</sub>
@@ -76,16 +79,16 @@
 - **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** <sub>TypeScript · ★ 25.2k</sub>
   面向更自主智能体系统的原型实现，探索多步任务自主执行能力。
   <sub>需要研究或参考自主 Agent 系统架构设计时。</sub>
-- **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** <sub>TypeScript · ★ 14.7k</sub>
+- **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** <sub>TypeScript · ★ 14.8k</sub>
   开源 AI 同事系统，每个智能体拥有独立浏览器、文件与工具环境。
   <sub>需要让智能体在隔离环境中自主操作浏览器和文件执行多步任务时。</sub>
+- **[nightly-labs/openbot](https://github.com/nightly-labs/openbot)** <sub>TypeScript · ★ 14.7k</sub>
+  本地优先的桌面工作台，为多个编码智能体提供独立工作区、任务队列与协作。
+  <sub>需要在本机同时运行并调度 Codex、Claude 等多个智能体协同完成任务时。</sub>
 - **[AndyMik90/Aperant](https://github.com/AndyMik90/Aperant)** <sub>TypeScript · ★ 14.6k</sub>
   支持跨多个会话自主推进任务的 AI 编码智能体。
   <sub>需要 Agent 在长周期任务上持续工作、而不是单轮对话时。</sub>
-- **[nightly-labs/openbot](https://github.com/nightly-labs/openbot)** <sub>TypeScript · ★ 14.5k</sub>
-  本地优先的桌面工作台，为多个编码智能体提供独立工作区、任务队列与协作。
-  <sub>需要在本机同时运行并调度 Codex、Claude 等多个智能体协同完成任务时。</sub>
-- **[wangzan101/Mika](https://github.com/wangzan101/Mika)** <sub>Kotlin · ★ 10.8k</sub>
+- **[wangzan101/Mika](https://github.com/wangzan101/Mika)** <sub>Kotlin · ★ 10.9k</sub>
   运行在 Android 手机上的端侧 AI 智能体，可自动操作 App 与网页完成任务。
   <sub>需要在手机上让 AI 代为操作应用、处理跨 App 任务时。</sub>
 - **[Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot)** <sub>JavaScript · ★ 9.9k</sub>
@@ -94,18 +97,18 @@
 - **[zai-org/ZCode](https://github.com/zai-org/ZCode)** <sub>TypeScript · ★ 9.1k</sub>
   Z.ai 推出的编码智能体运行框架，支持扩展。
   <sub>需要接入或试用 Z.ai 的编码 Agent 能力时。</sub>
-- **[vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop)** <sub>TypeScript · ★ 8.4k</sub>
+- **[vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop)** <sub>TypeScript · ★ 8.5k</sub>
   本地优先的 AI 编码智能体桌面应用，含 Rust 核心与可安装插件。
   <sub>希望在本机运行可扩展、数据不外传的编码 Agent 桌面端时。</sub>
 - **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** <sub>TypeScript · ★ 7.2k</sub>
   让命令行编码 Agent 在后台自动接任务并持续跟进，遇到需决策时才通知用户。
   <sub>希望编码 Agent 无人值守地连续处理任务、只在关键决策点介入时使用。</sub>
-- **[KunAgent/Kun](https://github.com/KunAgent/Kun)** <sub>TypeScript · ★ 6.4k</sub>
-  本地优先的 AI 智能体工作台，覆盖编码、写作、设计与研究，统一 GUI 与 TUI 运行时。
-  <sub>想要一个统一入口承载多种 Agent 任务、且数据留在本机时。</sub>
 - **[Tencent/LoopForge](https://github.com/Tencent/LoopForge)** <sub>Go · ★ 6.4k</sub>
   自托管的编码智能体工作流编排引擎，串联 CodeBuddy、Codex 与 Claude Code 并设人工审批环节。
   <sub>需要把多个编码 Agent 纳入统一流程、在关键节点人工把关时使用。</sub>
+- **[KunAgent/Kun](https://github.com/KunAgent/Kun)** <sub>TypeScript · ★ 6.4k</sub>
+  本地优先的 AI 智能体工作台，覆盖编码、写作、设计与研究，统一 GUI 与 TUI 运行时。
+  <sub>想要一个统一入口承载多种 Agent 任务、且数据留在本机时。</sub>
 - **[nano-muse/nanoMuse](https://github.com/nano-muse/nanoMuse)** <sub>Kotlin · ★ 3.9k</sub>
   跨手机、桌面与浏览器的开源个人智能体，可执行任务并保留记忆。
   <sub>想要一个跨设备运行、能记住你并在不可逆操作前确认的个人 Agent 时。</sub>
@@ -115,16 +118,16 @@
 - **[zqiren/Orbital](https://github.com/zqiren/Orbital)** <sub>Python · ★ 1.3k</sub>
   面向自主智能体的编排与管理框架，强调上下文归用户所有、智能体可替换。
   <sub>需要搭建多智能体协作系统并自行掌控上下文与记忆时。</sub>
-- **[abcwyc/pi-agent-desktop](https://github.com/abcwyc/pi-agent-desktop)** <sub>TypeScript · ★ 965</sub>
+- **[abcwyc/pi-agent-desktop](https://github.com/abcwyc/pi-agent-desktop)** <sub>TypeScript · ★ 966</sub>
   跨平台桌面端 AI 编码智能体，无需配置环境或使用终端命令即可开始编码。
   <sub>希望以桌面应用形式使用编码 Agent、不想折腾命令行环境时。</sub>
-- **[w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot)** <sub>TypeScript · ★ 858</sub>
+- **[w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot)** <sub>TypeScript · ★ 860</sub>
   本地优先的桌面多智能体协作工具，支持群聊、浏览器与电脑操作。
   <sub>需要在本地部署多智能体团队并让其操作电脑完成任务时。</sub>
 - **[sandroandric/AgentHandover](https://github.com/sandroandric/AgentHandover)** <sub>Python · ★ 634</sub>
   观察用户操作习惯，转成可自改进的技能并交接给编码智能体。
   <sub>想让 Agent 学会你的固定工作方式、不必每次重复交代时。</sub>
-- **[yicheng47/runner](https://github.com/yicheng47/runner)** <sub>Rust · ★ 601</sub>
+- **[yicheng47/runner](https://github.com/yicheng47/runner)** <sub>Rust · ★ 600</sub>
   在真实终端中让多个编码智能体协作完成同一任务的编排工具。
   <sub>希望同时调度 Claude Code、Codex 等多个编码 Agent 处理同一任务时。</sub>
 - **[zds-xiaoxin/stardust-legacy](https://github.com/zds-xiaoxin/stardust-legacy)** <sub>TypeScript · ★ 325</sub>
@@ -139,42 +142,42 @@
 
 ## Agent 扩展、Skills 与工具协议
 
-<sub>44 个 · [返回目录](#目录)</sub>
+<sub>45 个 · [返回目录](#目录)</sub>
 
-- **[morluto/rea](https://github.com/morluto/rea)** <sub>TypeScript · ★ 490.4k</sub>
+- **[morluto/rea](https://github.com/morluto/rea)** <sub>TypeScript · ★ 490.9k</sub>
   为 Agent 提供逆向工程能力的工具集，可分析应用行为与原生二进制文件。
   <sub>需要让编码 Agent 借助 Ghidra 等工具做二进制反汇编与静态分析时。</sub>
-- **[mattpocock/skills](https://github.com/mattpocock/skills)** <sub>Shell · ★ 340.4k</sub>
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** <sub>Shell · ★ 340.9k</sub>
   作者从个人 .agents 目录整理出的面向工程师的 Agent Skills 集合。
   <sub>想参考他人实际使用的编码 Agent 技能配置时。</sub>
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** <sub>JavaScript · ★ 317k</sub>
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** <sub>JavaScript · ★ 317.4k</sub>
   为 Claude Code、Codex 等编码智能体提供技能、记忆与安全扩展的优化框架。
   <sub>需要给现有编码 Agent 补充技能、记忆与安全约束时。</sub>
-- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** <sub>JavaScript · ★ 205.3k</sub>
+- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** <sub>JavaScript · ★ 205.7k</sub>
   让 AI 编码代理遵循 YAGNI、少写代码的 Agent 技能插件。
   <sub>希望代理减少冗余代码、避免过度设计时。</sub>
-- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** <sub>Python · ★ 159.3k</sub>
+- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** <sub>Python · ★ 159.7k</sub>
   为 AI 代理提供多平台专业 UI/UX 设计能力的技能。
   <sub>让编码代理生成界面时具备设计规范与布局能力时。</sub>
-- **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** <sub>JavaScript · ★ 125.9k</sub>
+- **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** <sub>JavaScript · ★ 126.2k</sub>
   用于约束 AI 生成内容风格、避免通用化设计的 Agent 技能。
   <sub>觉得代理产出的前端设计千篇一律、想改善审美时。</sub>
-- **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** <sub>JavaScript · ★ 122.9k</sub>
+- **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** <sub>JavaScript · ★ 123k</sub>
   面向 AI 编码智能体的生产级工程技能集合。
   <sub>想给 Agent 补上成熟工程实践、减少低级失误时。</sub>
-- **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** <sub>HTML · ★ 79.5k</sub>
+- **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** <sub>HTML · ★ 79.7k</sub>
   面向多种编码 Agent 的图表设计技能集，输出自包含 HTML 与 SVG 图。
   <sub>想让编码 Agent 按统一风格生成架构图或数据可视化时。</sub>
-- **[yetone/magpie](https://github.com/yetone/magpie)** <sub>Go · ★ 46k</sub>
+- **[yetone/magpie](https://github.com/yetone/magpie)** <sub>Go · ★ 46.1k</sub>
   在 macOS 菜单栏为编码 Agent 切换与配置不同大模型后端的工具。
   <sub>想让 Codex、Claude Code 等 Agent 接入 DeepSeek、Kimi 等模型时。</sub>
 - **[alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)** <sub>HTML · ★ 31.7k</sub>
   面向编码 Agent 的 HTML 原生设计技能，可生成网页、原型、PPTX 与信息图。
   <sub>需要在 Claude Code、Cursor 等 Agent 中直接产出可交付设计稿时。</sub>
-- **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)** <sub>JavaScript · ★ 30.5k</sub>
+- **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)** <sub>JavaScript · ★ 30.6k</sub>
   将技术构想转为可交互等距机械图的 Claude Code 技能，输出 SVG 与可选 WebGL 着色器。
   <sub>需要为文档、文章或落地页快速生成机械结构示意图时。</sub>
-- **[vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)** <sub>Rust · ★ 28.2k</sub>
+- **[vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)** <sub>Rust · ★ 28.3k</sub>
   让 AI Agent 通过命令行调用桌面无障碍接口操作 macOS 应用的计算机使用工具。
   <sub>需要让 Agent 自动化操作桌面软件或构建桌面自动化流程时。</sub>
 - **[citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)** <sub>JavaScript · ★ 26.4k</sub>
@@ -186,10 +189,10 @@
 - **[dsh-market/dsh-market](https://github.com/dsh-market/dsh-market)** <sub>TypeScript · ★ 14.2k</sub>
   DeepSeek Harness 的可视化插件市场，支持浏览、搜索与一键安装插件。
   <sub>需要为 DeepSeek Harness 查找并安装插件、扩展其能力时。</sub>
-- **[jakubkrehel/skills](https://github.com/jakubkrehel/skills)** <sub>Markdown · ★ 13.6k</sub>
+- **[jakubkrehel/skills](https://github.com/jakubkrehel/skills)** <sub>Markdown · ★ 13.7k</sub>
   一组用于辅助构建界面设计的 Agent Skills 集合。
   <sub>让编码 Agent 按规范产出界面代码或设计稿时使用。</sub>
-- **[Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)** <sub>Python · ★ 11.6k</sub>
+- **[Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)** <sub>Python · ★ 11.7k</sub>
   一套面向 Claude 的 Agent Skills 集合，用于逆向分析、重建并测试现有应用。
   <sub>想让编码 Agent 按固定流程复刻某个应用或排查其缺陷时。</sub>
 - **[Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)** <sub>TypeScript · ★ 10.9k</sub>
@@ -204,19 +207,19 @@
 - **[alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** <sub>JavaScript · ★ 8.3k</sub>
   提供35种艺术风格与9种解说语法的动画生成 Skill，用代码驱动画面动效。
   <sub>需要为 Agent 增加艺术动画生成能力，或制作带解说的动态视觉内容时。</sub>
+- **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** <sub>TypeScript · ★ 6.1k</sub>
+  面向 Blender 的 Agent Skills 集合，通过 MCP 串联从粗模到引擎导出的制作流程。
+  <sub>用 Cursor 或 Claude Code 等 Agent 辅助 Blender 建模与导出时，可加载这套技能。</sub>
 - **[Tencent/teamai-cli](https://github.com/Tencent/teamai-cli)** <sub>TypeScript · ★ 6k</sub>
   面向团队场景的 AI 命令行工具。
   <sub>官方描述较简短，具体用法待补充。</sub>
-- **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** <sub>TypeScript · ★ 6k</sub>
-  面向 Blender 的 Agent Skills 集合，通过 MCP 串联从粗模到引擎导出的制作流程。
-  <sub>用 Cursor 或 Claude Code 等 Agent 辅助 Blender 建模与导出时，可加载这套技能。</sub>
 - **[omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar)** <sub>TypeScript · ★ 5.4k</sub>
   可扩展的侧边栏底座，内置文件编辑、终端、Git 与子代理页面。
   <sub>想给 DeepSeek Harness 增加自定义侧边栏能力时。</sub>
 - **[google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)** <sub>Go · ★ 4.9k</sub>
   Google 官方提供的 Gemini API 命令行工具，可在终端调用模型接口。
   <sub>需要在脚本或终端中直接调用 Gemini API 做批量请求或调试时。</sub>
-- **[WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** <sub>JavaScript · ★ 4.8k</sub>
+- **[WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** <sub>JavaScript · ★ 4.9k</sub>
   为 Antigravity 编辑器提供界面汉化、紧凑排版、上下文监控与会话分支的增强插件。
   <sub>使用 Antigravity 编码时，需要中文界面、用量监控或会话分支管理时。</sub>
 - **[MarkusPfundstein/mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian)** <sub>Python · ★ 4.6k</sub>
@@ -234,7 +237,7 @@
 - **[NarratorAI-Studio/narrator-ai-cli-skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill)** <sub>★ 3.4k</sub>
   封装 narrator-ai-cli 的 Agent Skill，供 Claude、Codex 等工具调用生成视频解说。
   <sub>想让编码 Agent 直接调用命令行完成影视解说或短剧配音生成时。</sub>
-- **[shaobeichen/dsh-pocket](https://github.com/shaobeichen/dsh-pocket)** <sub>JavaScript · ★ 3.2k</sub>
+- **[shaobeichen/dsh-pocket](https://github.com/shaobeichen/dsh-pocket)** <sub>JavaScript · ★ 3.3k</sub>
   把电脑上运行的 DeepSeek Harness Web 服务通过二维码同步到手机访问的插件。
   <sub>需要在手机上远程查看和操作电脑端 DeepSeek Harness 时使用。</sub>
 - **[yaojingang/yao-meta-skill](https://github.com/yaojingang/yao-meta-skill)** <sub>Python · ★ 2.7k</sub>
@@ -246,7 +249,7 @@
 - **[tjxj/z-skills](https://github.com/tjxj/z-skills)** <sub>Python · ★ 695</sub>
   一组可复用的 Agent Skills 技能集合，用 Python 实现。
   <sub>需要为编码智能体补充可复用技能扩展时。</sub>
-- **[alchaincyf/huashu-chrome](https://github.com/alchaincyf/huashu-chrome)** <sub>JavaScript · ★ 620</sub>
+- **[alchaincyf/huashu-chrome](https://github.com/alchaincyf/huashu-chrome)** <sub>JavaScript · ★ 632</sub>
   通过 MCP 与 Chrome 扩展让 AI Agent 操控带登录态的浏览器。
   <sub>需要让 Agent 操作已登录的网页、复用现有会话时。</sub>
 - **[XiNian-dada/Fuck_My_Shit_Mountain](https://github.com/XiNian-dada/Fuck_My_Shit_Mountain)** <sub>HTML · ★ 515</sub>
@@ -255,16 +258,19 @@
 - **[alchaincyf/huashu-report](https://github.com/alchaincyf/huashu-report)** <sub>Python · ★ 513</sub>
   面向机构级研究报告生成的 Agent Skill，含报告原型与图表流水线。
   <sub>需要让 Agent 按规范产出结构化研究报告与图表时。</sub>
-- **[Haruhi764/OmniCAD-Skill](https://github.com/Haruhi764/OmniCAD-Skill)** <sub>Python · ★ 398</sub>
+- **[Haruhi764/OmniCAD-Skill](https://github.com/Haruhi764/OmniCAD-Skill)** <sub>Python · ★ 399</sub>
   面向 AI Agent 的 2D CAD 绘图与质检技能，可生成并校验 DXF、DWG 与 PDF 图纸。
   <sub>需要让编码 Agent 自动完成工程图纸绘制或图纸质量检查时。</sub>
-- **[oil-oil/dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui)** <sub>Python · ★ 290</sub>
+- **[oil-oil/dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui)** <sub>Python · ★ 291</sub>
   Oil UI 的 DeepSeek Harness 原生插件，可自动切换本地安装的 Oil UI Pro。
   <sub>在 DeepSeek Harness 中使用 Oil UI 并需要自动切换本地 Pro 版本时。</sub>
+- **[konnga/skill-buddy](https://github.com/konnga/skill-buddy)** <sub>TypeScript · ★ 158</sub>
+  用于跨多个 AI Agent 管理、安装与同步 Skills 和 MCP Server 的桌面工作台。
+  <sub>当你在多个编码 Agent 之间共用 Skills 与 MCP 配置、需要统一管理时。</sub>
 - **[Heyvhuang/copybook-skills](https://github.com/Heyvhuang/copybook-skills)** <sub>Python · ★ 151</sub>
   面向编码智能体的提示词、规则与技能集合，以插件形式供 Claude Code 和 Codex 使用。
   <sub>需要为 Claude Code 或 Codex 统一配置提示词规则与技能扩展时。</sub>
-- **[SunkenInTime/t3-themes](https://github.com/SunkenInTime/t3-themes)** <sub>TypeScript · ★ 76</sub>
+- **[SunkenInTime/t3-themes](https://github.com/SunkenInTime/t3-themes)** <sub>TypeScript · ★ 77</sub>
   T3Code 的社区主题库，以 JSON 形式提交主题并提供应用内预览。
   <sub>需要为 T3Code 编辑器更换或贡献界面主题时。</sub>
 - **[suzike/dsh-freestyle-theme](https://github.com/suzike/dsh-freestyle-theme)** `自研` <sub>TypeScript · ★ 12</sub>
@@ -308,7 +314,7 @@
 - **[MemTensor/memmy-agent](https://github.com/MemTensor/memmy-agent)** <sub>TypeScript · ★ 2.4k</sub>
   为多个 AI 编码工具提供共享长期记忆与持久上下文的本地记忆中枢。
   <sub>希望 Claude Code、Codex 等不同 Agent 共用同一份个人记忆与上下文时。</sub>
-- **[SourceWeft/SourceWeft](https://github.com/SourceWeft/SourceWeft)** <sub>TypeScript · ★ 675</sub>
+- **[SourceWeft/SourceWeft](https://github.com/SourceWeft/SourceWeft)** <sub>TypeScript · ★ 681</sub>
   可自托管的 AI 工作站，整合智能体、技能、MCP 与带引用的知识库问答。
   <sub>希望用自有模型和基础设施搭建带引用来源的文档问答与知识库时。</sub>
 - **[0xCoach/TaoSheng](https://github.com/0xCoach/TaoSheng)** <sub>Kotlin · ★ 551</sub>
@@ -328,7 +334,7 @@
 - **[matlab/matlab-mcp-server](https://github.com/matlab/matlab-mcp-server)** <sub>Go · ★ 1.9k</sub>
   MathWorks 官方 MCP server，让 AI 应用直接运行 MATLAB。
   <sub>想让 Claude 等 AI 直接执行 MATLAB 代码时。</sub>
-- **[matlab/simulink-agentic-toolkit](https://github.com/matlab/simulink-agentic-toolkit)** <sub>HTML · ★ 1.4k</sub>
+- **[matlab/simulink-agentic-toolkit](https://github.com/matlab/simulink-agentic-toolkit)** <sub>HTML · ★ 1.5k</sub>
   让 AI 智能体具备 Simulink 与基于模型设计工作能力的官方工具集。
   <sub>想让 Agent 参与 Simulink 建模与 MBD 流程时。</sub>
 - **[matlab/matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit)** <sub>MATLAB · ★ 1.4k</sub>
@@ -363,7 +369,7 @@
 - **[pms67/PID](https://github.com/pms67/PID)** <sub>C · ★ 952</sub>
   C 语言实现的 PID 控制器。
   <sub>需要在嵌入式项目中集成 PID 控制时。</sub>
-- **[ecubus/EcuBus-Pro](https://github.com/ecubus/EcuBus-Pro)** <sub>C++ · ★ 922</sub>
+- **[ecubus/EcuBus-Pro](https://github.com/ecubus/EcuBus-Pro)** <sub>C++ · ★ 923</sub>
   覆盖 UDS、CAN-TP、DOIP、LIN 与类 CAPL 脚本的汽车 ECU 开发与 HIL 测试工具。
   <sub>做 ECU 诊断、总线通信或 HIL 测试、又不想依赖商业工具链时。</sub>
 - **[auto-py-utils/py-canoe](https://github.com/auto-py-utils/py-canoe)** <sub>Python · ★ 126</sub>
@@ -392,16 +398,16 @@
 - **[AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)** <sub>Python · ★ 165.4k</sub>
   本地部署的 Stable Diffusion 图像生成 Web 界面。
   <sub>想在本机跑文生图、且需要完整参数控制与插件生态时。</sub>
-- **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** <sub>Python · ★ 147.7k</sub>
+- **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** <sub>Python · ★ 147.8k</sub>
   根据主题或关键词自动生成高清短视频的 AI 工作流工具。
   <sub>需要批量制作短视频素材、自动配音加字幕时。</sub>
-- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** <sub>JavaScript · ★ 103.6k</sub>
+- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** <sub>JavaScript · ★ 104.2k</sub>
   生成架构图、流程图、时序图与数据流图的自包含 HTML Agent Skill。
   <sub>需要带动效、可导出、可验证的技术图表时。</sub>
-- **[storytold/photocraft](https://github.com/storytold/photocraft)** <sub>Rust · ★ 83.1k</sub>
+- **[storytold/photocraft](https://github.com/storytold/photocraft)** <sub>Rust · ★ 83.3k</sub>
   用纯 Rust 从零编写的开源照片编辑软件。
   <sub>需要对图片进行编辑处理，并希望使用开源本地工具时。</sub>
-- **[meta/astryx](https://github.com/meta/astryx)** <sub>TypeScript · ★ 35k</sub>
+- **[meta/astryx](https://github.com/meta/astryx)** <sub>TypeScript · ★ 35.2k</sub>
   可定制、面向智能体使用的开源设计系统，提供组件与设计规范。
   <sub>需要为产品搭建统一界面规范，或让智能体按设计系统生成界面时。</sub>
 - **[ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video)** <sub>Python · ★ 30.7k</sub>
@@ -413,7 +419,7 @@
 - **[Cocoon-AI/architecture-diagram-generator](https://github.com/Cocoon-AI/architecture-diagram-generator)** <sub>HTML · ★ 7.7k</sub>
   把系统架构描述生成独立 HTML/SVG 架构图的 Claude Skill。
   <sub>需要快速产出可分享的架构图、又不想手绘时。</sub>
-- **[ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel)** <sub>Python · ★ 5.1k</sub>
+- **[ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel)** <sub>Python · ★ 5.2k</sub>
   面向社交媒体的开源 AI 智能体，可发现热点、生成内容并一键发布到多平台。
   <sub>需要批量产出并分发小红书、抖音、知乎等平台内容时。</sub>
 - **[LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)** <sub>JavaScript · ★ 2.8k</sub>
@@ -428,13 +434,13 @@
 - **[Aryanutkarsh/SeeCode](https://github.com/Aryanutkarsh/SeeCode)** <sub>JavaScript · ★ 1.1k</sub>
   根据简短 JSON 规格生成可交互动画架构图的工具，面向编码智能体。
   <sub>需要把系统设计或代码结构快速转成可探索的动画图表时。</sub>
-- **[guanmo-ai/design-style](https://github.com/guanmo-ai/design-style)** <sub>TypeScript · ★ 693</sub>
+- **[guanmo-ai/design-style](https://github.com/guanmo-ai/design-style)** <sub>TypeScript · ★ 702</sub>
   每日分享一种设计风格，提供动效短片、风格图与制作指南并开放源码。
   <sub>需要参考设计风格或制作动效短片、风格图素材时使用。</sub>
 - **[NINKCH/dsh-infinite_canvas](https://github.com/NINKCH/dsh-infinite_canvas)** <sub>JavaScript · ★ 129</sub>
   基于节点的短剧创作插件，覆盖剧本、分镜、素材一致性与视频生成及剪辑。
   <sub>需要本地化、自带模型的短剧脚本到成片一体化创作流程时。</sub>
-- **[joeseesun/joka](https://github.com/joeseesun/joka)** <sub>TypeScript · ★ 25</sub>
+- **[joeseesun/joka](https://github.com/joeseesun/joka)** <sub>TypeScript · ★ 26</sub>
   将选中文字通过快捷键生成高清文字海报的桌面工具。
   <sub>需要把笔记或摘录快速排版成可分享的文字海报时。</sub>
 - **[suzike/nanju-write-paper](https://github.com/suzike/nanju-write-paper)** `自研` <sub>HTML · ★ 9</sub>
@@ -454,7 +460,7 @@
 - **[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)** <sub>TypeScript · ★ 13.4k</sub>
   开源 AI 办公套件，含文档、表格、幻灯片与 PDF 编辑器及本地文件读写命令行工具。
   <sub>需要本地用自有密钥让编码智能体创建和编辑 Office 文件时。</sub>
-- **[Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)** <sub>C# · ★ 10.4k</sub>
+- **[Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)** <sub>C# · ★ 10.5k</sub>
   开源的 Windows 桌面整理工具，用 WinUI 3 小组件管理桌面文件与图标。
   <sub>Windows 桌面文件杂乱，需要分类整理并添加桌面小组件时。</sub>
 - **[guaguastandup/zotero-pdf2zh](https://github.com/guaguastandup/zotero-pdf2zh)** <sub>Python · ★ 8.7k</sub>
@@ -475,16 +481,16 @@
 - **[ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice)** <sub>Rust · ★ 1.9k</sub>
   用 Rust 与 GPUI 构建的离线优先桌面办公套件。
   <sub>需要在本地离线处理文档、不依赖云服务的办公场景时。</sub>
-- **[fuxiaoai/tidings-rss](https://github.com/fuxiaoai/tidings-rss)** <sub>Python · ★ 690</sub>
+- **[fuxiaoai/tidings-rss](https://github.com/fuxiaoai/tidings-rss)** <sub>Python · ★ 691</sub>
   经过筛选与实时校验的 OPML 订阅源合集，覆盖 AI、新闻、研究、播客等。
   <sub>需要批量导入 RSS 阅读器、快速搭建信息订阅源时使用。</sub>
-- **[yetone/alma-relay](https://github.com/yetone/alma-relay)** <sub>JavaScript · ★ 618</sub>
+- **[yetone/alma-relay](https://github.com/yetone/alma-relay)** <sub>JavaScript · ★ 619</sub>
   可自托管的中继服务，用手机远程访问桌面端 Alma 应用。
   <sub>需要在手机上随时远程操作桌面应用时。</sub>
 - **[aoyamashou/UUyc-companion](https://github.com/aoyamashou/UUyc-companion)** <sub>Swift · ★ 359</sub>
   Mac 版 UU 远程辅助工具，自动创建同分辨率虚拟屏并管理其他屏幕。
   <sub>在 Mac 上使用 UU 远程时想消除黑边、避免窗口错位时。</sub>
-- **[jackwener/Kaze](https://github.com/jackwener/Kaze)** <sub>JavaScript · ★ 271</sub>
+- **[jackwener/Kaze](https://github.com/jackwener/Kaze)** <sub>JavaScript · ★ 281</sub>
   macOS 上的轻量浏览器，内置可在标签页中执行任务的智能体。
   <sub>日常浏览网页并希望由智能体协助处理页面内容时。</sub>
 - **[RoversX/ThinkTerm](https://github.com/RoversX/ThinkTerm)** <sub>Rust · ★ 269</sub>
@@ -510,13 +516,13 @@
 
 <sub>25 个 · [返回目录](#目录)</sub>
 
-- **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)** <sub>★ 548k</sub>
+- **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)** <sub>★ 548.3k</sub>
   汇集各类主题优质资源清单的 Awesome 列表总目录仓库。
   <sub>想按主题查找学习资料、工具或开源项目索引时。</sub>
-- **[ossu/computer-science](https://github.com/ossu/computer-science)** <sub>HTML · ★ 212.2k</sub>
+- **[ossu/computer-science](https://github.com/ossu/computer-science)** <sub>HTML · ★ 212.3k</sub>
   免费的计算机科学自学课程路线。
   <sub>想按完整课程体系自学 CS 时。</sub>
-- **[521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub)** <sub>Python · ★ 193.2k</sub>
+- **[521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub)** <sub>Python · ★ 193.3k</sub>
   面向入门者的开源项目推荐月刊。
   <sub>想发现适合上手的开源项目时。</sub>
 - **[jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days)** <sub>Jupyter Notebook · ★ 188.1k</sub>
@@ -525,16 +531,16 @@
 - **[justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN)** <sub>★ 119.8k</sub>
   免费计算机技术中文书籍索引。
   <sub>需要找中文技术书时。</sub>
-- **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** <sub>Python · ★ 81.7k</sub>
+- **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** <sub>Python · ★ 81.8k</sub>
   从零学习 AI 工程的教程项目，覆盖 LLM、Agent 与深度学习。
   <sub>想系统入门 AI 工程并动手实现各模块时作为学习路线。</sub>
-- **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** <sub>Python · ★ 65.8k</sub>
+- **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** <sub>Python · ★ 65.9k</sub>
   基于多智能体与 RAG 的个性化长期学习辅导系统。
   <sub>想搭建能持续跟踪学习进度并答疑的 AI 辅导工具时。</sub>
 - **[bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book)** <sub>Python · ★ 60.9k</sub>
   开源书籍《深入理解 AI Agent》，含全书正文、PDF 与按章配套代码。
   <sub>想系统学习 AI Agent 设计原理与工程实践，并对照代码动手实现时。</sub>
-- **[storytold/craft-anything](https://github.com/storytold/craft-anything)** <sub>Rust · ★ 49.1k</sub>
+- **[storytold/craft-anything](https://github.com/storytold/craft-anything)** <sub>Rust · ★ 49.4k</sub>
   帮助理解任意软件工作原理并动手仿制实现的学习型项目。
   <sub>想通过拆解并复刻现有软件来学习系统设计与实现时。</sub>
 - **[izackwu/TeachYourselfCS-CN](https://github.com/izackwu/TeachYourselfCS-CN)** <sub>★ 22.2k</sub>
@@ -576,10 +582,10 @@
 - **[ninetyhe-90/training-explore](https://github.com/ninetyhe-90/training-explore)** <sub>TypeScript · ★ 156</sub>
   交互式演示大语言模型训练过程的探索工具。
   <sub>想直观理解 LLM 训练各阶段原理时用于学习。</sub>
-- **[joeseesun/qiaomu-ui-learn-dsh](https://github.com/joeseesun/qiaomu-ui-learn-dsh)** <sub>TypeScript · ★ 128</sub>
+- **[joeseesun/qiaomu-ui-learn-dsh](https://github.com/joeseesun/qiaomu-ui-learn-dsh)** <sub>TypeScript · ★ 130</sub>
   UI 设计学习资源集，含设计参考、交互标本、审美测验与 Markdown 笔记。
   <sub>需要系统学习 UI 设计、查阅交互案例或做审美练习时使用。</sub>
-- **[oil-oil/vibe-hub](https://github.com/oil-oil/vibe-hub)** <sub>TypeScript · ★ 22</sub>
+- **[oil-oil/vibe-hub](https://github.com/oil-oil/vibe-hub)** <sub>TypeScript · ★ 24</sub>
   面向 Vibe Coding 新手的双语可视化术语图鉴，含 413 个概念与交互示例。
   <sub>刚接触 AI 辅助编程，需要系统了解界面、前后端与 Git 术语时。</sub>
 - **[suzike/EmbedSummary](https://github.com/suzike/EmbedSummary)** `自研` <sub>★ 1</sub>
@@ -596,7 +602,7 @@
 - **[PaddlePaddle/Paddle](https://github.com/PaddlePaddle/Paddle)** <sub>C++ · ★ 24.1k</sub>
   百度开源的深度学习框架（飞桨）。
   <sub>需要在国产框架上训练与部署模型时。</sub>
-- **[optuna/optuna](https://github.com/optuna/optuna)** <sub>Python · ★ 15.1k</sub>
+- **[optuna/optuna](https://github.com/optuna/optuna)** <sub>Python · ★ 15.2k</sub>
   面向机器学习的超参数自动搜索与优化框架，支持分布式并行试验。
   <sub>需要为模型训练自动调参、并行跑多组试验并管理结果时。</sub>
 - **[DLR-RM/stable-baselines3](https://github.com/DLR-RM/stable-baselines3)** <sub>Python · ★ 14.1k</sub>
@@ -624,13 +630,13 @@
 
 <sub>9 个 · [返回目录](#目录)</sub>
 
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** <sub>TypeScript · ★ 90.2k</sub>
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** <sub>TypeScript · ★ 90.7k</sub>
   一个 TypeScript 编写的代码仓库，缺少官方描述与主题标签。
   <sub>信息有限，待补充。</sub>
-- **[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)** <sub>HTML · ★ 78.5k</sub>
+- **[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)** <sub>HTML · ★ 78.6k</sub>
   按性价比排序的循证生活指南，涵盖健康、理财、法律、社保与育儿等主题。
   <sub>需要查阅有出处依据的生活决策建议时，可参考其成本收益与证据等级。</sub>
-- **[tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)** <sub>Rust · ★ 20k</sub>
+- **[tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)** <sub>Rust · ★ 20.1k</sub>
   用纯 Rust 编写的开源参数化 3D CAD 应用，支持桌面、Web 与 MCP 自动化。
   <sub>需要开源参数化建模工具，或想通过 MCP 驱动 CAD 自动化流程时。</sub>
 - **[HeyPuter/everything](https://github.com/HeyPuter/everything)** <sub>JavaScript · ★ 10.5k</sub>
@@ -642,7 +648,7 @@
 - **[Cai-aa/CAE-Agent-Hub](https://github.com/Cai-aa/CAE-Agent-Hub)** <sub>Python · ★ 1.5k</sub>
   信息有限，待补充。
   <sub>信息有限，待补充。</sub>
-- **[the-snowpear/omp-studio](https://github.com/the-snowpear/omp-studio)** <sub>TypeScript · ★ 290</sub>
+- **[the-snowpear/omp-studio](https://github.com/the-snowpear/omp-studio)** <sub>TypeScript · ★ 291</sub>
   无描述信息的 TypeScript 项目，用途无法从元数据判断。
   <sub>信息有限，待补充。</sub>
 - **[km-open-lab/SunMemo](https://github.com/km-open-lab/SunMemo)** <sub>Swift · ★ 4</sub>
@@ -679,7 +685,7 @@
 
 [![定时同步状态](https://github.com/suzike/starred-toolbox/actions/workflows/sync-stars.yml/badge.svg?branch=main)](https://github.com/suzike/starred-toolbox/actions/workflows/sync-stars.yml)
 
-<sub>数据更新于 2026-12-05 20:23 UTC</sub>
+<sub>数据更新于 2026-12-06 11:46 UTC</sub>
 
 - 唯一来源是本账号的 Star 列表，由 GitHub Actions 每小时定时拉取，不做任何主动发现。
 - 新增条目会调用大模型归类并生成「这是什么 / 什么时候用」两句解读；没有配置模型密钥时降级为规则归类。
