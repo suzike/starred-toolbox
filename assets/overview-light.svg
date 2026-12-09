@@ -46,18 +46,18 @@
 <text x="818.0" y="402.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#0F172A" font-weight="600" text-anchor="end">2</text>
 <rect x="32" y="426.0" width="3" height="14" rx="1.5" fill="#4F46E5"/>
 <text x="46.0" y="438.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0F172A" font-weight="600">语言分布</text>
-<rect x="32.0" y="455.0" width="127.1" height="26" rx="13.0" fill="#F4F6FA"/>
-<circle cx="46.5" cy="468.0" r="3.5" fill="#3178C6" stroke="#0B1220" stroke-opacity="0.16" stroke-width="0.8"/>
-<text x="57.0" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#566174">TypeScript</text>
-<text x="148.1" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600" text-anchor="end">53</text>
-<rect x="167.1" y="455.0" width="100.2" height="26" rx="13.0" fill="#F4F6FA"/>
-<circle cx="181.6" cy="468.0" r="3.5" fill="#3572A5" stroke="#0B1220" stroke-opacity="0.16" stroke-width="0.8"/>
-<text x="192.1" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#566174">Python</text>
-<text x="256.3" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600" text-anchor="end">52</text>
+<rect x="32.0" y="455.0" width="100.2" height="26" rx="13.0" fill="#F4F6FA"/>
+<circle cx="46.5" cy="468.0" r="3.5" fill="#3572A5" stroke="#0B1220" stroke-opacity="0.16" stroke-width="0.8"/>
+<text x="57.0" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#566174">Python</text>
+<text x="121.2" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600" text-anchor="end">53</text>
+<rect x="140.2" y="455.0" width="127.1" height="26" rx="13.0" fill="#F4F6FA"/>
+<circle cx="154.7" cy="468.0" r="3.5" fill="#3178C6" stroke="#0B1220" stroke-opacity="0.16" stroke-width="0.8"/>
+<text x="165.2" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#566174">TypeScript</text>
+<text x="256.3" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600" text-anchor="end">53</text>
 <rect x="275.3" y="455.0" width="127.1" height="26" rx="13.0" fill="#F4F6FA"/>
 <circle cx="289.8" cy="468.0" r="3.5" fill="#F1E05A" stroke="#0B1220" stroke-opacity="0.16" stroke-width="0.8"/>
 <text x="300.3" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#566174">JavaScript</text>
-<text x="391.4" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600" text-anchor="end">25</text>
+<text x="391.4" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600" text-anchor="end">24</text>
 <rect x="410.4" y="455.0" width="86.8" height="26" rx="13.0" fill="#F4F6FA"/>
 <circle cx="424.9" cy="468.0" r="3.5" fill="#E34C26" stroke="#0B1220" stroke-opacity="0.16" stroke-width="0.8"/>
 <text x="435.4" y="472.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#566174">HTML</text>
